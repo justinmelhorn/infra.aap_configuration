@@ -1,0 +1,4 @@
+---
+security_fixes:
+  - dispatch - Add ``no_log`` to the wildcard vars merge task in ``include_wildcard_vars.yml`` so merged resource lists, including credential ``inputs``, are no longer printed in task results at ``-v`` and above or stored in AAP job event data. Masking follows ``aap_configuration_secure_logging`` (default ``true``) and can be turned off for debugging (https://github.com/redhat-cop/infra.aap_configuration/issues/1371).
+...
